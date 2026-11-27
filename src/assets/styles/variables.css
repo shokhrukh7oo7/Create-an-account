@@ -1,0 +1,35 @@
+:root {
+  /* Background */
+  --bg-main: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 50%, rgba(0, 212, 255, 1) 100%);
+  --bg-black: #000000;
+  --bg-primary: #303030;
+  --bg-secondary: #12101C;
+  --bg-grey: #616161;
+
+  --bg-card: #171720;
+  --bg-input: #20202b;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #92929f;
+  --text-muted: #626270;
+
+  /* Colors */
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+
+  --success: #22c55e;
+  --error: #ef4444;
+  --warning: #f59e0b;
+
+  /* Border */
+  --border-color: #292936;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Transition */
+  --transition: 0.3s ease;
+}
