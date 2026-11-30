@@ -4,6 +4,7 @@ import PasswordInput from "../PasswordInput/PasswordInput";
 
 // hooks
 import useInputValidation from "../../hooks/useInputValidation";
+import usePasswordStrength from "../../hooks/usePasswordStrength";
 
 // images
 import banner from "../../images/banner.jpg";
@@ -29,6 +30,7 @@ function App() {
   const lastname = useInputValidation("", validateName, "Name cannot contain numbers");
   const email = useInputValidation("", validateEmail, "Please enter a valid email address");
   const password = useInputValidation("", validatePassword, "Password must be at least 12 characters");
+  const passwordStrength = usePasswordStrength(password.value);
 
   return (
     <div className="container">
@@ -84,6 +86,39 @@ function App() {
                   onChange={password.onChange}
                   error={password.error}
                 />
+
+                <div className="password-strength">
+                  <div className="password-strength-header">
+                    <span>Password strength</span>
+                    <span className={`strength-${passwordStrength.strength}`}>{passwordStrength.strength}</span>
+                  </div>
+
+                  <div className="strength-progress">
+                    <div
+                      className={`strength-progress-bar strength-${passwordStrength.strength}`}
+                      style={{
+                        width: `${passwordStrength.percentage}%`,
+                      }}
+                    />
+                  </div>
+
+                  <ul className="password-checks">
+                    <li>
+                      {passwordStrength.checks.hasMinLength ? "✓" : "○"}
+                      At least 12 characters
+                    </li>
+
+                    <li>
+                      {passwordStrength.checks.hasNumber ? "✓" : "○"}
+                      Number
+                    </li>
+
+                    <li>
+                      {passwordStrength.checks.hasSpecialChar ? "✓" : "○"}
+                      Special character
+                    </li>
+                  </ul>
+                </div>
               </div>
 
               <div className="third-form-wrapper">

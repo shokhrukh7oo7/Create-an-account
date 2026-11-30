@@ -14,3 +14,72 @@
 .input-success {
   border-color: var(--success) !important;
 }
+
+/* password strength */
+.password-strength {
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+
+.password-strength-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+}
+
+.strength-progress {
+  width: 100%;
+  height: 5px;
+  background: var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.strength-progress-bar {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+.strength-weak {
+  color: var(--error);
+}
+
+.strength-progress-bar.strength-weak {
+  background: var(--error);
+}
+
+.strength-medium {
+  color: var(--warning);
+}
+
+.strength-progress-bar.strength-medium {
+  background: var(--warning);
+}
+
+.strength-strong {
+  color: var(--success);
+}
+
+.strength-progress-bar.strength-strong {
+  background: var(--success);
+}
+
+.password-checks {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.password-checks li {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
