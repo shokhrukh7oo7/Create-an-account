@@ -84,15 +84,6 @@ function App() {
                   onChange={password.onChange}
                   error={password.error}
                 />
-                {/* <Input
-                  type="password"
-                  name="new-password"
-                  placeholder="Enter your password"
-                  autoComplete="new-password"
-                  value={password.value}
-                  onChange={password.onChange}
-                  error={password.error}
-                /> */}
               </div>
 
               <div className="third-form-wrapper">
