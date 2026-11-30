@@ -37,7 +37,7 @@
   gap: clamp(15px, 1.5vw, 25px);
   flex: 1;
   min-width: 0;
-  padding: clamp(20px, 2vw, 30px);
+  padding: clamp(10px, 2vw, 30px);
 }
 
 .create-account-form-header {
@@ -146,6 +146,22 @@
 
 .form-wrapper button:hover {
   background-color: var(--accent-hover);
+}
+
+.for-browser p {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-primary);
+  font-size: clamp(14px, 1.3vw, 20px);
+}
+
+.for-browser p::before,
+.for-browser p::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: var(--text-secondary);
 }
 
 .for-browser .items {
