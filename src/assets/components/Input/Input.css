@@ -1,8 +1,16 @@
-.form-control.input-error {
-  border-color: #ef4444;
+.input-wrapper .form-control:focus {
+  border-color: var(--accent);
+}
+
+.input-wrapper .form-control.input-error {
+  border-color: var(--error);
 }
 
 .input-error-message {
-  color: #ef4444;
+  color: var(--error);
   font-size: 12px;
+}
+
+.input-success {
+  border-color: var(--success) !important;
 }

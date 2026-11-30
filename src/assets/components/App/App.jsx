@@ -1,12 +1,35 @@
+// components
 import Input from "../Input/Input";
+import PasswordInput from "../PasswordInput/PasswordInput";
 
+// hooks
+import useInputValidation from "../../hooks/useInputValidation";
+
+// images
 import banner from "../../images/banner.jpg";
 import google from "../../images/google.svg";
 import apple from "../../images/apple.svg";
 
+// css
 import "./App.css";
 
+// validation rules
+const validateName = (value) => {
+  return value.trim() !== "" && !/\d/.test(value);
+};
+const validateEmail = (value) => {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+};
+const validatePassword = (value) => {
+  return value.length >= 12;
+};
+
 function App() {
+  const firstname = useInputValidation("", validateName, "Name cannot contain numbers");
+  const lastname = useInputValidation("", validateName, "Name cannot contain numbers");
+  const email = useInputValidation("", validateEmail, "Please enter a valid email address");
+  const password = useInputValidation("", validatePassword, "Password must be at least 12 characters");
+
   return (
     <div className="container">
       <div className="create-account-wrapper">
@@ -26,17 +49,50 @@ function App() {
           <div className="create-account-form">
             <form className="form-wrapper">
               <div className="first-form-wrapper">
-                <Input type="text" name="firstname" placeholder="First Name" />
-                <Input type="text" name="lastname" placeholder="Last Name" />
+                <Input
+                  type="text"
+                  name="firstname"
+                  placeholder="First Name"
+                  value={firstname.value}
+                  onChange={firstname.onChange}
+                  error={firstname.error}
+                />
+                <Input
+                  type="text"
+                  name="lastname"
+                  placeholder="Last Name"
+                  value={lastname.value}
+                  onChange={lastname.onChange}
+                  error={lastname.error}
+                />
               </div>
               <div className="second-form-wrapper">
-                <Input type="email" name="email" placeholder="Email" autoComplete="Email" />
                 <Input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  autoComplete="Email"
+                  value={email.value}
+                  onChange={email.onChange}
+                  error={email.error}
+                />
+                <PasswordInput
+                  name="password"
+                  placeholder="Enter your password"
+                  autoComplete="new-password"
+                  value={password.value}
+                  onChange={password.onChange}
+                  error={password.error}
+                />
+                {/* <Input
                   type="password"
                   name="new-password"
                   placeholder="Enter your password"
                   autoComplete="new-password"
-                />
+                  value={password.value}
+                  onChange={password.onChange}
+                  error={password.error}
+                /> */}
               </div>
 
               <div className="third-form-wrapper">

@@ -188,6 +188,10 @@
   height: clamp(25px, 2.2vw, 35px);
 }
 
+.text-danger {
+  color: red;
+}
+
 @media (max-width: 992px) {
   .create-account-image-wrapper {
     display: none;
