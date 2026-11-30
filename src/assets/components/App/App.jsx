@@ -7,12 +7,12 @@ import "./App.css";
 function App() {
   return (
     <div className="container">
-      <div className="create-accaunt-wrapper">
-        <div className="create-accaunt-image-wrapper">
+      <div className="create-account-wrapper">
+        <div className="create-account-image-wrapper">
           <img src={banner} alt="image" />
         </div>
 
-        <div className="create-accaunt-form-wrapper">
+        <div className="create-account-form-wrapper">
           <div className="create-account-form-header">
             <h1>Create an account</h1>
             <p>
@@ -28,14 +28,22 @@ function App() {
                 <input type="text" className="form-control" placeholder="Last Name" />
               </div>
               <div className="second-form-wrapper">
-                <input type="email" className="form-control" placeholder="Email" />
-                <input type="password" className="form-control" placeholder="Enter your password" />
+                <input type="email" name="email" className="form-control" placeholder="Email" autoComplete="Email" />
+                <input
+                  type="password"
+                  name="new-password"
+                  className="form-control"
+                  placeholder="Enter your password"
+                  autoComplete="new-password"
+                />
               </div>
 
               <div className="third-form-wrapper">
-                <input type="checkbox" className="form-control" />
+                <input type="checkbox" id="terms" className="form-control" />
                 <p>
-                  I agree to the <a href="#">term & conditions</a>
+                  <label htmlFor="terms">
+                    I agree to the <a href="#">term & conditions</a>
+                  </label>
                 </p>
               </div>
 
@@ -44,7 +52,7 @@ function App() {
           </div>
 
           <div className="for-browser">
-            <p className="Or register with"></p>
+            <p className="or-register-with">Or register with</p>
             <div className="items">
               <a href="#">
                 <img src={google} alt="image" />
