@@ -1,3 +1,5 @@
+import Input from "../Input/Input";
+
 import banner from "../../images/banner.jpg";
 import google from "../../images/google.svg";
 import apple from "../../images/apple.svg";
@@ -24,15 +26,14 @@ function App() {
           <div className="create-account-form">
             <form className="form-wrapper">
               <div className="first-form-wrapper">
-                <input type="text" className="form-control" placeholder="First Name" />
-                <input type="text" className="form-control" placeholder="Last Name" />
+                <Input type="text" name="firstname" placeholder="First Name" />
+                <Input type="text" name="lastname" placeholder="Last Name" />
               </div>
               <div className="second-form-wrapper">
-                <input type="email" name="email" className="form-control" placeholder="Email" autoComplete="Email" />
-                <input
+                <Input type="email" name="email" placeholder="Email" autoComplete="Email" />
+                <Input
                   type="password"
                   name="new-password"
-                  className="form-control"
                   placeholder="Enter your password"
                   autoComplete="new-password"
                 />
