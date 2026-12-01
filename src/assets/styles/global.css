@@ -17,7 +17,19 @@ html {
 
 body {
   font-family: "Inter", sans-serif;
-  background: var(--bg-secondary);
+  background: linear-gradient(
+    255deg in oklch,
+    oklch(24.41% 0.0868 10.55) 0%,
+    oklch(25.07% 0.0923 0.1) 11.1%,
+    oklch(26.03% 0.1003 345.42) 22.2%,
+    oklch(27.17% 0.1102 332.5) 33.3%,
+    oklch(28.45% 0.1223 323.54) 44.4%,
+    oklch(29.91% 0.1363 316.34) 55.6%,
+    oklch(31.5% 0.1502 310.31) 66.7%,
+    oklch(33.45% 0.165 305.22) 77.8%,
+    oklch(35.54% 0.1798 301.31) 88.9%,
+    oklch(37.01% 0.1902 298.69) 100%
+  );
   color: var(--text-primary);
 }
 

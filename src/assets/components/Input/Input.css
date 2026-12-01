@@ -21,6 +21,11 @@
   margin-bottom: 20px;
 }
 
+.password-strength span,
+.password-strength ul li {
+  color: var(--text-primary);
+}
+
 .password-strength-header {
   display: flex;
   justify-content: space-between;
